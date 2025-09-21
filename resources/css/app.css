@@ -1,0 +1,20 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+main.flex-fill {
+    flex: 1 0 auto; /* fleksibel mengambil ruang tersisa */
+}
+
+footer {
+    flex-shrink: 0; /* jangan mengecil */
+    background-color: #222;
+    color: #fff;
+    text-align: center;
+    padding: 20px 0;
+}
